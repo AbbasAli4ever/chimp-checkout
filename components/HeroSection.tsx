@@ -22,7 +22,7 @@ export function HeroSection() {
 
   const { scrollYProgress } = useScroll({
     target: containerRef,
-    offset: ["start end", "end center"],
+    offset: ["start end", "center center"],
   });
 
   const rotateX = useTransform(scrollYProgress, [0, 1], [30, 0]);
@@ -199,7 +199,7 @@ export function HeroSection() {
           }}
         >
           <Image
-            src="/images/dashboard.png"
+            src="/images/tablet.svg"
             alt="CheckoutChimp Dashboard Mockup"
             width={1200}
             height={800}
@@ -215,7 +215,7 @@ export function HeroSection() {
         whileInView="visible"
         viewport={{ once: true, margin: "-50px" }}
         variants={staggerContainer}
-        className="w-full max-w-7xl mx-auto mt-16 sm:mt-24 md:mt-32 mb-12 sm:mb-16 grid grid-cols-2 xl:grid-cols-4 gap-6 sm:gap-8 text-center px-0 sm:px-4"
+        className="w-full max-w-7xl mx-auto mb-12 sm:mb-16 grid grid-cols-2 xl:grid-cols-4 gap-6 sm:gap-8 text-center px-0 sm:px-4"
       >
         {[
           { value: 1500, prefix: "", suffix: "+", label: "Merchants Protected" },

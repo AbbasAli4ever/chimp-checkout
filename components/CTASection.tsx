@@ -14,7 +14,7 @@ const staggerContainer: Variants = {
 
 export function CTASection() {
   return (
-    <section className="py-14 sm:py-20 xl:py-24 px-4 bg-linear-to-b from-white to-blue-50 text-center relative overflow-hidden">
+    <section className="pt-14 pb-24 sm:pt-20 sm:pb-36 xl:pt-24 lg:pb-40 px-4 bg-linear-to-b from-white to-blue-50 text-center relative overflow-hidden">
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-blue-100/50 blur-[120px] rounded-full pointer-events-none" />
 
       <motion.div
@@ -43,6 +43,9 @@ export function CTASection() {
           </button>
         </motion.div>
       </motion.div>
+
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src="/images/check.svg" alt="Verified" className="absolute z-10 w-full left-1/2 -translate-x-1/2 max-w-5xl mt-10" />
     </section>
   );
 }

@@ -62,16 +62,16 @@ export function FeaturesSection() {
             className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-50 border border-slate-200 shadow-sm text-sm font-medium text-slate-600 mb-6"
           >
             <span className="w-2 h-2 rounded-full bg-[#004EFF] animate-pulse"></span>
-            Core Features
+            Features
           </motion.div>
           <motion.h2
             variants={fadeUpVariant}
             className="text-2xl sm:text-3xl md:text-4xl xl:text-5xl font-bold mb-4 tracking-tight text-slate-900"
           >
-            Built for scale and stability
+            Our Core Features
           </motion.h2>
           <motion.p variants={fadeUpVariant} className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto px-2 sm:px-0">
-            Everything you need to run your payment infrastructure smoothly without interruptions.
+           Scale your protection as your business grows.
           </motion.p>
         </motion.div>
 
@@ -83,13 +83,16 @@ export function FeaturesSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.5, delay: idx * 0.1 }}
-              className="p-6 sm:p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:border-[#004EFF]/30 hover:shadow-md transition-all group"
+              className="relative p-6 sm:p-8 rounded-3xl border border-slate-200/60 bg-[#F8FAFC] overflow-hidden transition-all group"
             >
-              <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-white border border-slate-200 flex items-center justify-center mb-4 sm:mb-6 shadow-sm group-hover:scale-110 transition-transform">
-                <feature.icon className="w-5 h-5 sm:w-6 sm:h-6 text-[#004EFF]" />
+              {/* Bottom-right blur glow */}
+              <div className="absolute bottom-0 right-0 w-1/3 h-2/3 bg-[#004EFF] rounded-full blur-2xl opacity-70 pointer-events-none translate-x-1/4 translate-y-1/4" />
+
+              <div className="relative z-10 w-12 h-12 rounded-2xl bg-[#004EFF] flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                <feature.icon className="w-6 h-6 text-white" />
               </div>
-              <h3 className="text-lg sm:text-xl font-bold text-slate-900 mb-2 sm:mb-3">{feature.title}</h3>
-              <p className="text-slate-600 leading-relaxed text-sm">{feature.desc}</p>
+              <h3 className="relative z-10 text-lg sm:text-xl font-bold text-slate-900 mb-2">{feature.title}</h3>
+              <p className="relative z-10 text-slate-500 leading-relaxed text-sm">{feature.desc}</p>
             </motion.div>
           ))}
         </div>

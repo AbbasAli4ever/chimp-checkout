@@ -74,8 +74,8 @@ export function ServicesSection() {
             <div className="space-y-4 sm:space-y-6 mb-6 sm:mb-10 relative z-10 mt-2">
               <div className="flex items-start gap-4">
                 <div className="mt-1">
-                  <div className="w-6 h-6 rounded-full bg-blue-50 flex items-center justify-center border border-blue-200">
-                    <span className="text-[#004EFF] text-lg font-black leading-none pb-1">*</span>
+                  <div className="w-7 h-7 rounded-full bg-red-50 flex items-center justify-center border border-red-200 shrink-0">
+                    <AlertTriangle className="w-3.5 h-3.5 text-red-500" />
                   </div>
                 </div>
                 <div>
@@ -89,8 +89,8 @@ export function ServicesSection() {
               </div>
               <div className="flex items-start gap-4">
                 <div className="mt-1">
-                  <div className="w-6 h-6 rounded-full bg-sky-50 flex items-center justify-center border border-sky-200">
-                    <span className="text-sky-500 text-lg font-black leading-none pb-1">*</span>
+                  <div className="w-7 h-7 rounded-full bg-green-50 flex items-center justify-center border border-green-200 shrink-0">
+                    <CheckCircle className="w-3.5 h-3.5 text-green-500" />
                   </div>
                 </div>
                 <div>
