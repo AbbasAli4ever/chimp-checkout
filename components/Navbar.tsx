@@ -27,10 +27,8 @@ export function Navbar() {
             onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
             className="flex items-center gap-2 cursor-pointer"
           >
-            <Image src="/images/favicon.svg" alt="CheckoutChimp" width={32} height={32} />
-            <span className="font-semibold text-lg tracking-tight text-slate-900">
-              CheckoutChimp
-            </span>
+            <Image src="/images/logo.svg" alt="CheckoutChimp" width={112} height={32} />
+           
           </button>
 
           {/* Desktop Nav Links */}

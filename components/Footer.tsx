@@ -2,6 +2,7 @@
 
 import { Shield } from "lucide-react";
 import { motion } from "motion/react";
+import Image from "next/image";
 
 export function Footer() {
   return (
@@ -13,14 +14,7 @@ export function Footer() {
       className="py-6 sm:py-8 px-4 border-t border-slate-200 bg-white text-center text-slate-500 text-xs sm:text-sm"
     >
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-3 sm:gap-4">
-        <div className="flex items-center gap-2 text-slate-900 font-semibold text-sm sm:text-base">
-          <div className="w-6 h-6 rounded-full bg-[#004EFF] flex items-center justify-center p-0.5">
-            <div className="w-full h-full bg-white rounded-full flex items-center justify-center">
-              <Shield className="w-3 h-3 text-[#004EFF]" />
-            </div>
-          </div>
-          CheckoutChimp
-        </div>
+        <Image src="/images/logo.svg" alt="CheckoutChimp" width={112} height={32} />
         <p>© {new Date().getFullYear()} CheckoutChimp. All rights reserved.</p>
         <div className="flex gap-4">
           <a href="#" className="hover:text-[#004EFF] transition-colors">
