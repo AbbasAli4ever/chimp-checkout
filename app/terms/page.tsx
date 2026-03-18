@@ -146,8 +146,8 @@ export default function TermsPage() {
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 font-['Inter',sans-serif] selection:bg-[#004EFF] selection:text-white overflow-x-hidden relative">
       {/* Background blobs */}
-      <div className="absolute top-0 left-0 w-[600px] h-[600px] bg-blue-100/60 blur-[150px] rounded-full pointer-events-none -translate-x-1/2 -translate-y-1/2" />
-      <div className="absolute top-[30%] right-0 w-[500px] h-[500px] bg-sky-100/50 blur-[150px] rounded-full pointer-events-none translate-x-1/2" />
+      <div className="absolute top-0 left-0 w-150 h-150 bg-blue-100/60 blur-[150px] rounded-full pointer-events-none -translate-x-1/2 -translate-y-1/2" />
+      <div className="absolute top-[30%] right-0 w-125 h-125 bg-sky-100/50 blur-[150px] rounded-full pointer-events-none translate-x-1/2" />
 
       {/* Navbar */}
       <header className="pt-6 px-4 md:px-8 fixed top-0 left-0 right-0 z-50">
@@ -294,7 +294,7 @@ export default function TermsPage() {
           <Image src="/images/logo.svg" alt="CheckoutChimp" width={112} height={32} />
           <p>© {new Date().getFullYear()} CheckoutChimp. All rights reserved.</p>
           <div className="flex gap-4">
-            <Link href="#" className="hover:text-[#004EFF] transition-colors">Privacy</Link>
+            <Link href="/privacy" className="hover:text-[#004EFF] transition-colors">Privacy</Link>
             <Link href="/terms" className="text-[#004EFF] font-medium">Terms</Link>
             <Link href="#" className="hover:text-[#004EFF] transition-colors">Contact</Link>
           </div>
