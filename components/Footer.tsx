@@ -1,8 +1,8 @@
 "use client";
 
-import { Shield } from "lucide-react";
 import { motion } from "motion/react";
 import Image from "next/image";
+import Link from "next/link";
 
 export function Footer() {
   return (
@@ -17,12 +17,12 @@ export function Footer() {
         <Image src="/images/logo.svg" alt="CheckoutChimp" width={112} height={32} />
         <p>© {new Date().getFullYear()} CheckoutChimp. All rights reserved.</p>
         <div className="flex gap-4">
-          <a href="#" className="hover:text-[#004EFF] transition-colors">
+          <Link href="/privacy" className="hover:text-[#004EFF] transition-colors">
             Privacy
-          </a>
-          <a href="#" className="hover:text-[#004EFF] transition-colors">
+          </Link>
+          <Link href="/terms" className="hover:text-[#004EFF] transition-colors">
             Terms
-          </a>
+          </Link>
           <a href="#" className="hover:text-[#004EFF] transition-colors">
             Contact
           </a>
